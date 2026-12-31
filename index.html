@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -22,7 +22,7 @@ nav { display:flex; flex-wrap:wrap; gap:1.15rem; font-size:.92rem; }
 h1 { margin:0; font-family:Georgia,serif; font-weight:500; font-size:clamp(3rem,6.6vw,6rem); letter-spacing:-.065em; line-height:.98; }
 .hero p { max-width:25ch; font-size:clamp(1.03rem,2vw,1.24rem); margin:1.35rem 0; }
 .hero-art { overflow:hidden; position:relative; min-height:22rem; }
-.hero-art img { position:absolute; right:0; top:50%; transform:translateY(-50%); height:100%; width:200%; object-fit:cover; object-position:right center; }
+.hero-art img { display:block; width:100%; height:100%; object-fit:contain; }
 .button { display:inline-block; background:var(--green); color:#fff; padding:.7rem 1.1rem; border-radius:8px; font-weight:650; text-decoration:none; }
 .features { padding:3.5rem 0; }
 h2 { font-family:Georgia,serif; font-size:clamp(1.9rem,4vw,2.8rem); font-weight:500; margin:0 0 1.1rem; }
@@ -36,16 +36,22 @@ footer p { max-width:64ch; }
   .wrap { width:calc(100% - 28px); }
   .hero { grid-template-columns:1fr; min-height:0; }
   .hero-art { min-height:0; aspect-ratio:1.42; }
-  .hero-art img { object-fit:fill; width:200%; }
+  .hero-art img { object-fit:contain; }
   .features-list { grid-template-columns:1fr; gap:1rem; }
   .features { padding:2.5rem 0; }
 }
+.screenshots { padding:0 0 3.5rem; }
+.gallery { display:grid; grid-template-columns:repeat(2,minmax(0, 320px)); gap:clamp(.75rem,4vw,2.5rem); }
+.gallery figure { margin:0; }
+.gallery img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:18px; }
+.gallery figcaption { margin-top:.7rem; font-weight:650; }
+.store-art { display:block; width:100%; height:auto; margin:0 0 3.5rem; border-radius:16px; }
 </style>
 </head>
 <body>
 <header class="wrap">
 <a class="brand" href="./"><img src="daily-motion-icon.png" alt="" width="38" height="38">Daily Motion</a>
-<nav aria-label="Main"><a href="#features">Features</a><a href="https://ecoliteracie.github.io/daily-motion-privacy/">Privacy</a></nav>
+<nav aria-label="Main"><a href="#screenshots">Screenshots</a><a href="https://ecoliteracie.github.io/daily-motion-privacy/">Privacy</a></nav>
 </header>
 <main class="wrap">
 <section class="hero">
@@ -54,7 +60,7 @@ footer p { max-width:64ch; }
 <p>Guided stretches and workouts for home or the gym.</p>
 <a class="button" href="#features">Explore Daily Motion</a>
 </div>
-<div class="hero-art" aria-hidden="true"><img src="daily-motion-feature-graphic.png" alt="" width="1024" height="500"></div>
+<div class="hero-art"><img src="daily-motion-icon.png" alt="Daily Motion logo, a seated stretch with a green motion trail" width="512" height="512"></div>
 </section>
 <section class="features" id="features">
 <h2>How it works</h2>
@@ -64,6 +70,14 @@ footer p { max-width:64ch; }
 <article><h3>See what you’ve done</h3><p>Review your workout history and the weights you used. Your history stays on your phone.</p></article>
 </div>
 </section>
+<section class="screenshots" id="screenshots" aria-labelledby="screenshots-title">
+<h2 id="screenshots-title">See Daily Motion in action</h2>
+<div class="gallery">
+<figure><a href="start-screen.png"><img src="start-screen.png" alt="Daily Motion Start screen showing illustrated workout cards and their durations" width="1080" height="2340" loading="lazy"></a><figcaption>Choose a routine</figcaption></figure>
+<figure><a href="routine-screen.png"><img src="routine-screen.png" alt="Daily Motion routine preview showing difficulty options and per-exercise repetition controls" width="1080" height="2340" loading="lazy"></a><figcaption>Review and adjust your exercises</figcaption></figure>
+</div>
+</section>
+<img class="store-art" src="daily-motion-feature-graphic.png" alt="Daily Motion wordmark beside a seated stretching illustration" width="1024" height="500" loading="lazy">
 </main>
 <footer class="wrap">
 <a href="https://ecoliteracie.github.io/daily-motion-privacy/">Privacy policy</a> · <a href="mailto:casuallogiclab@gmail.com">Contact</a>
