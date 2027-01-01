@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Daily Motionは、自宅やジムでのストレッチやトレーニングをガイドするAndroidアプリです。">
+<title>Daily Motion | ストレッチとトレーニングのガイド</title>
+<link rel="canonical" href="https://casual-logic-lab.github.io/daily-motion/ja/">
+<link rel="alternate" hreflang="en" href="https://casual-logic-lab.github.io/daily-motion/">
+<link rel="alternate" hreflang="ja" href="https://casual-logic-lab.github.io/daily-motion/ja/">
+<link rel="stylesheet" href="../language.css">
+<script src="../language.js"></script>
+<link rel="icon" href="../daily-motion-icon.png" type="image/png">
+<style>
+:root { color-scheme: light; --ink:#14352b; --green:#13563e; --mint:#ddf4e8; --paper:#f9f8ef; --line:#bfd3c7; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:var(--paper); font-family:system-ui,sans-serif; line-height:1.55; }
+a { color:inherit; text-underline-offset:.2em; }
+a:focus-visible { outline:3px solid #b96129; outline-offset:5px; }
+.wrap { width:min(1120px, calc(100% - 48px)); margin-inline:auto; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; padding:1.25rem 0; }
+.brand { display:inline-flex; align-items:center; gap:.65rem; font-weight:750; text-decoration:none; }
+.brand img { width:38px; height:38px; border-radius:10px; }
+nav { display:flex; flex-wrap:wrap; gap:1.15rem; font-size:.92rem; }
+.hero { display:grid; grid-template-columns:1fr 1fr; min-height:31rem; background:var(--mint); border-radius:24px; overflow:hidden; }
+.hero-copy { padding:clamp(1.7rem,5vw,4.25rem); align-self:center; }
+h1 { margin:0; font-family:Georgia,serif; font-weight:500; font-size:clamp(3rem,6.6vw,6rem); letter-spacing:-.065em; line-height:.98; }
+.hero p { max-width:25ch; font-size:clamp(1.03rem,2vw,1.24rem); margin:1.35rem 0; }
+.hero-art { overflow:hidden; position:relative; min-height:22rem; }
+.hero-art img { display:block; width:100%; height:100%; object-fit:contain; }
+.button { display:inline-block; background:var(--green); color:#fff; padding:.7rem 1.1rem; border-radius:8px; font-weight:650; text-decoration:none; }
+.features { padding:3.5rem 0; }
+h2 { font-family:Georgia,serif; font-size:clamp(1.9rem,4vw,2.8rem); font-weight:500; margin:0 0 1.1rem; }
+.features-list { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; }
+.features article { border-top:1px solid var(--line); padding:1rem 0 0; }
+h3 { margin:0; font-size:1.1rem; }
+.features p { margin:.45rem 0; }
+footer { border-top:1px solid var(--line); padding:1.25rem 0 2.25rem; font-size:.9rem; }
+footer p { max-width:64ch; }
+@media (max-width:700px) {
+  .wrap { width:calc(100% - 28px); }
+  .hero { grid-template-columns:1fr; min-height:0; }
+  .hero-art { min-height:0; aspect-ratio:1.42; }
+  .hero-art img { object-fit:contain; }
+  .features-list { grid-template-columns:1fr; gap:1rem; }
+  .features { padding:2.5rem 0; }
+}
+.screenshots { padding:0 0 3.5rem; }
+.gallery { display:grid; grid-template-columns:repeat(2,minmax(0, 320px)); gap:clamp(.75rem,4vw,2.5rem); }
+.gallery figure { margin:0; }
+.gallery img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:18px; }
+.gallery figcaption { margin-top:.7rem; font-weight:650; }
+.store-art { display:block; width:100%; height:auto; margin:0 0 3.5rem; border-radius:16px; }
+:lang(ja) h1 { font-family:system-ui,sans-serif; font-size:clamp(2rem,4.2vw,4.1rem); letter-spacing:0; line-height:1.25; }
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="./"><img src="../daily-motion-icon.png" alt="" width="38" height="38">Daily Motion</a>
+<nav aria-label="メインナビゲーション"><a href="#screenshots">スクリーンショット</a><a href="privacy/">プライバシー</a></nav>
+<nav class="languages" aria-label="表示言語"><a href="../?lang=en" lang="en" hreflang="en">English</a><a href="../ja/?lang=ja" lang="ja" hreflang="ja" aria-current="page">日本語</a></nav>
+</header>
+<main class="wrap">
+<section class="hero">
+<div class="hero-copy">
+<h1>からだを動かす<br>時間を。</h1>
+<p>自宅でもジムでも、ガイドに沿ってストレッチやトレーニング。</p>
+<a class="button" href="#features">Daily Motionの使い方を見る</a>
+</div>
+<div class="hero-art"><img src="../daily-motion-icon.png" alt="Daily Motionのロゴ。座ってストレッチする人と緑の軌跡" width="512" height="512"></div>
+</section>
+<section class="features" id="features">
+<h2>使い方</h2>
+<div class="features-list">
+<article><h3>ルーティンを選ぶ</h3><p>マットや椅子でできるストレッチや、ジムで行うトレーニングを選べます。</p></article>
+<article><h3>ガイドに沿って運動する</h3><p>イラストで動きを確認し、タイマーや音声ガイドを使いながら進められます。</p></article>
+<article><h3>トレーニングを振り返る</h3><p>トレーニングの履歴や使用した重量を確認できます。履歴は端末内に保存されます。</p></article>
+</div>
+</section>
+<section class="screenshots" id="screenshots" aria-labelledby="screenshots-title">
+<h2 id="screenshots-title">アプリの画面を見る</h2>
+<div class="gallery">
+<figure><a href="../start-screen.png?v=clean"><img src="../start-screen.png?v=clean" alt="イラスト付きのルーティンと所要時間が表示されたDaily Motionのスタート画面" width="1080" height="2340" loading="lazy"></a><figcaption>ルーティンを選ぶ</figcaption></figure>
+<figure><a href="../routine-screen.png?v=clean"><img src="../routine-screen.png?v=clean" alt="難易度を選び、運動ごとに回数を調整できるDaily Motionのルーティン確認画面" width="1080" height="2340" loading="lazy"></a><figcaption>運動内容を確認・調整する</figcaption></figure>
+</div>
+</section>
+<img class="store-art" src="../daily-motion-feature-graphic.png" alt="座ってストレッチするイラストとDaily Motionのロゴ" width="1024" height="500" loading="lazy">
+</main>
+<footer class="wrap">
+<a href="privacy/">プライバシーポリシー</a> · <a href="mailto:casuallogiclab@gmail.com">お問い合わせ</a>
+<p>対象は18歳以上の方です。Daily Motionは一般的な運動をガイドするアプリであり、医療機器ではありません。</p>
+</footer>
+</body>
+</html>

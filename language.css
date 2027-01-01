@@ -1,0 +1,17 @@
+﻿.languages {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .25rem;
+  padding: .2rem;
+  border: 1px solid currentColor;
+  border-radius: .6rem;
+}
+.languages a {
+  padding: .3rem .55rem;
+  border-radius: .35rem;
+}
+.languages a[aria-current="page"] {
+  background: #13563e;
+  color: white;
+  text-decoration: none;
+}
